@@ -170,14 +170,14 @@ Open **`http://localhost:5173`** in your browser.
 
 ## Screenshots
 
-### 1. Landing Page
-![Landing Page](demo/1.png)
+### 1. Dashboard Page
+![Dashboard Page](demo/1.png)
 
 ### 2. Login Page
 ![Login Page](demo/2.png)
 
-### 3. Dashboard & Watchlist
-![Dashboard](demo/3.png)
+### 3. Landing Page
+![Landing](demo/3.png)
 
 ---
 
